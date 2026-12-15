@@ -3,8 +3,8 @@ Contributors: yingling017, twinpictures
 Donate link: http://jasonyingling.me
 Tags: footnotes, read, blogging, hover, tooltips, editing, endnotes, Formatting, writing, bibliography, notes, reference
 Requires at least: 3.0.1
-Tested up to: 7.1
-Stable tag: 1.1.14
+Tested up to: 7.2
+Stable tag: 1.1.15
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,9 @@ This is a hard reset to fix a bug with themes/plugins using `do_shortcode( get_t
 2. Several footnotes (feetnote?) at the bottom of the post.
 
 == Changelog ==
+
+= 1.1.15 =
+* Tested with WordPress 7.2.
 
 = 1.1.14 =
 * Tested with WordPress 7.1.
